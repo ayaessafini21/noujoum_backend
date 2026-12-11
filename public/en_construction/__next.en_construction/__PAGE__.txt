@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0jprkkfwsix64.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/2wkq8pqqhyjg1.js"
+b:I[96256,["$3","$a"],"default"]
+c:I[22016,["$3","$a"],""]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+:HL["/_next/static/chunks/1t3vz096lva4g.css","style"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"construction-page","data-navbar-bg":true,"children":[["$","$Lb",null,{}],["$","div",null,{"className":"construction-page__inner","children":[["$","div",null,{"className":"construction-page__content","children":[["$","p",null,{"className":"construction-page__eyebrow","children":"BIENTÔT DISPONIBLE"}],["$","h1",null,{"className":"construction-page__title","children":["La suite",["$","br",null,{}],"se construit."]}],["$","p",null,{"className":"construction-page__description","children":["Cette page est actuellement en cours de construction.",["$","br",null,{}],"Revenez bientôt pour découvrir la suite."]}],["$","$Lc",null,{"href":"/","className":"construction-page__button","children":["Retour à l'accueil",["$","svg",null,{"width":"22","height":"22","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M5 12h14m-6-6 6 6-6 6"}]}]]}]]}],["$","div",null,{"className":"construction-page__visual","aria-hidden":"true","children":["$","svg",null,{"className":"construction-page__star","viewBox":"0 0 400 400","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","children":[["$","path",null,{"d":"M190 0 L190 190 L0 190 L105 150 L75 80 L145 112 Z"}],["$","path",null,{"d":"M210 0 L255 112 L325 80 L295 150 L400 190 L210 190 Z"}],["$","path",null,{"d":"M210 210 L400 210 L295 250 L325 320 L255 288 L210 400 Z"}]]}]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1t3vz096lva4g.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2wkq8pqqhyjg1.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+1:[["children",{"s":"en_construction","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"En cours de construction | Fondation Ali Zaoua"}],["$","meta","1",{"name":"description","content":"Cette page est actuellement en cours de construction."}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"wy2hV0he2_eX9eAark1Db"}
+f:null
+17:true
+8:300
+8:C
+16:0
+6:"$undefined"
+15:"$undefined"
+10:"$undefined"

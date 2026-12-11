@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs><g id="star" transform="translate(-105.13 -20.14)"><path d="M124.927 21.136H106.123V40.2868L110.31 28.9645L117.419 32.2329L114.15 25.1239L124.927 21.136Z"/><path d="M124.927 19.1508H106.123V0L110.31 11.3223L117.419 8.05391L114.15 15.1628L124.927 19.1508Z"/><path d="M85.3333 19.1508H104.129V0L99.9412 11.3223L92.8323 8.05391L96.1007 15.1628L85.3333 19.1508Z"/></g></defs>
+<use href="#star" transform="translate(1430 115) scale(14)" fill="#5D2676" opacity=".075"/>
+<use href="#star" transform="translate(80 825) scale(9)" fill="#5D2676" opacity=".10"/>
+<use href="#star" transform="translate(1190 735) scale(2.2)" fill="#F45B3A" opacity=".25"/>
+<path d="M0 700 L155 765 L130 795 L330 900" fill="none" stroke="#F45B3A" stroke-width="3" opacity=".65"/>
+</svg>

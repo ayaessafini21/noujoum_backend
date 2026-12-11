@@ -1,3 +1,4 @@
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes
@@ -5,21 +6,32 @@
 
     RewriteEngine On
 
-    # Handle Authorization Header
+    # Preserve Laravel headers
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
-    # Handle X-XSRF-Token Header
     RewriteCond %{HTTP:x-xsrf-token} .
     RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
-    # Redirect Trailing Slashes If Not A Folder...
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_URI} (.+)/$
-    RewriteRule ^ %1 [L,R=301]
+    # Keep Laravel API, dashboard, authentication and health routes
+    RewriteRule ^(api|dashboard|settings|login|register|logout|forgot-password|reset-password|verify-email|email|confirm-password|two-factor-challenge|up)(/|$) index.php [END]
 
-    # Send Requests To Front Controller...
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteRule ^ index.php [L]
+    # Next.js homepage
+    RewriteRule ^$ site/index.html [END]
+
+    # Next.js static assets and RSC .txt files
+    RewriteCond %{DOCUMENT_ROOT}/site/$1 -f
+    RewriteRule ^(.+)$ site/$1 [END]
+
+    # Next.js exported pages
+    RewriteCond %{DOCUMENT_ROOT}/site/$1/index.html -f
+    RewriteRule ^(.+?)/?$ site/$1/index.html [END]
+
+    # Existing Laravel public files/directories
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [END]
+
+    # Laravel fallback
+    RewriteRule ^ index.php [END]
 </IfModule>
